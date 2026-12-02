@@ -1,9 +1,0 @@
-# Fichiers de l'éditeur et du système
-.DS_Store
-Thumbs.db
-.idea/
-.vscode/
-
-# Journaux et sessions locales
-*.log
-*.swp
